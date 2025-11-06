@@ -1,0 +1,8 @@
+npm create vite@latest task-client -- --template react-ts 
+
+npm create vite@latest task-client (ALTHOUGH THIS IS WHAT I DID ONLY,I PICKED REACT THEN TYPESCRIPT)
+
+cd task-client
+npm install
+npm install axios react-router-dom
+npm run dev
